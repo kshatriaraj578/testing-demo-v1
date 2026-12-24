@@ -1,0 +1,11 @@
+This is a sample testing file.AWSTemplateFormatVersion: "2010-09-09"
+This is a sample testing file.AWSTemplateFormatVersion: "2010-09-09"
+This is a sample testing file.AWSTemplateFormatVersion: "2010-09-09"
+This is a sample testing file.AWSTemplateFormatVersion: "2010-09-09"
+This is a sample testing file.AWSTemplateFormatVersion: "2010-09-09"
+his is a sample testing file.AWSTemplateFormatVersion: "2010-09-09"
+AWSTemplateFormatVersion: "2010-09-09"
+Conditions:
+  
+
+  
